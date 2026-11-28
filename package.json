@@ -1,0 +1,17 @@
+{
+  "name": "marmeto-orders-integration",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "orders/create webhook -> courier shipment integration (Marmeto take-home)",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "start:app": "node src/server.js",
+    "start:mock": "node mock-courier.js",
+    "reconcile": "node scripts/reconcile.js",
+    "replay-parked": "node scripts/replay-parked.js",
+    "send-webhook": "node scripts/send-webhook.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=22.5.0" }
+}
